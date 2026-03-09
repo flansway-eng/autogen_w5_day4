@@ -1,0 +1,22 @@
+# Secrets
+.env
+
+# Venv
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Logs / nohup outputs
+*.log
+nohup.out
+
+# Any ad-hoc outputs
+*.txt
+
+# IDE
+.vscode/
+.idea/
+.DS_Store
